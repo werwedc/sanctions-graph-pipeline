@@ -1,0 +1,16 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+.venv
+venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# The Data (Too big for GitHub)
+data/
+
+# IDE settings
+.idea/
+.vscode/
